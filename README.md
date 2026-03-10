@@ -2,4 +2,4 @@
 
 tobias halpern
 
-i havent showered in 3 days, am i stinky?
+havent showered in 3 days, am i stinky?
